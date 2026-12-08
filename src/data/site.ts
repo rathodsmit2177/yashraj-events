@@ -83,7 +83,7 @@ export const services: Service[] = [
       "Fairy & warm lighting",
       "Photo booth corner",
     ],
-    image: "/images/sample/wedding-mandap-34079355.jpg",
+    image: "/images/sample/royal-fort-mandap-33417234.jpg",
   },
   {
     slug: "engagement-decoration",
@@ -95,7 +95,7 @@ export const services: Service[] = [
       "Beautiful ring-ceremony stages with floral arches, neon name boards, ring platters and lighting that look stunning in photos.",
     startingPrice: 25000,
     includes: ["Stage backdrop", "Floral arch", "Neon name board", "Ring platter decor", "Couple seating"],
-    image: "/images/sample/engagement-stage-33469001.jpg",
+    image: "/images/sample/white-floral-stage-39725718.jpg",
   },
   {
     slug: "haldi-mehendi-decoration",
@@ -107,7 +107,7 @@ export const services: Service[] = [
       "Vibrant yellow and green setups with marigold strings, umbrellas, jhula swings, low seating and props for fun Haldi and Mehendi functions.",
     startingPrice: 20000,
     includes: ["Marigold backdrop", "Jhula / swing", "Umbrella ceiling", "Floor seating (baithak)", "Props & signage"],
-    image: "/images/sample/haldi-stage-39820645.jpg",
+    image: "/images/sample/floral-haldi-mandap-31307957.jpg",
   },
   {
     slug: "birthday-decoration",
@@ -119,7 +119,7 @@ export const services: Service[] = [
       "Balloon arches, themed backdrops, cake tables and name boards — from simple home decor to full party halls, for kids' themes and milestone birthdays.",
     startingPrice: 5000,
     includes: ["Balloon arch / garland", "Theme backdrop", "Cake table decor", "Name & age board", "Welcome board"],
-    image: "/images/sample/birthday-balloons-7548036.jpg",
+    image: "/images/sample/gold-birthday-balloons-1543762.jpg",
   },
   {
     slug: "baby-shower-decoration",
@@ -131,7 +131,7 @@ export const services: Service[] = [
       "Graceful pastel decor with floral swings, mom-to-be chair, welcome boards and photo corners for baby showers and baby welcome functions.",
     startingPrice: 12000,
     includes: ["Mom-to-be seating", "Pastel backdrop", "Floral swing", "Welcome board", "Photo corner"],
-    image: "/images/sample/baby-shower-38258862.jpg",
+    image: "/images/sample/white-orchid-decor-16601930.jpg",
   },
   {
     slug: "anniversary-decoration",
@@ -143,7 +143,7 @@ export const services: Service[] = [
       "Romantic surprises with candles, rose petals, heart balloons and fairy lights — at home, on a terrace or a full party hall for 25th and 50th anniversaries.",
     startingPrice: 4000,
     includes: ["Rose petal & candle decor", "Heart balloons", "Fairy lights", "Photo frame backdrop"],
-    image: "/images/sample/anniversary-candles-11586397.jpg",
+    image: "/images/sample/rose-candle-table-16935969.jpg",
   },
   {
     slug: "housewarming-decoration",
@@ -155,7 +155,7 @@ export const services: Service[] = [
       "Traditional entrance torans, flower rangoli, pooja area decor and marigold strings for a blessed griha pravesh and vastu pujan.",
     startingPrice: 6000,
     includes: ["Entrance toran", "Flower rangoli", "Pooja area decor", "Marigold strings"],
-    image: "/images/sample/housewarming-rangoli-36778018.jpg",
+    image: "/images/sample/brass-diya-flowers-6213685.jpg",
   },
   {
     slug: "shop-opening-decoration",
@@ -167,7 +167,7 @@ export const services: Service[] = [
       "Make your opening memorable with balloon arches, ribbon-cutting setup, flower stands and branded backdrops.",
     startingPrice: 8000,
     includes: ["Balloon arch at entrance", "Ribbon-cutting setup", "Flower stands", "Branded backdrop"],
-    image: "/images/sample/shop-opening-25310898.jpg",
+    image: "/images/sample/chandelier-event-hall-14646749.jpg",
   },
 ];
 
@@ -187,7 +187,7 @@ export const themes: Theme[] = [
     eventTypes: ["wedding", "engagement"],
     description: "Maroon & gold drapes, jharokha frames, lanterns and marigold — a palace feel.",
     startingPrice: 90000,
-    image: "/images/sample/royal-venue-38302968.jpg",
+    image: "/images/sample/golden-chandelier-venue-40881220.jpg",
   },
   {
     slug: "traditional-gujarati",
@@ -195,7 +195,7 @@ export const themes: Theme[] = [
     eventTypes: ["wedding", "haldi-mehendi", "housewarming"],
     description: "Bandhani fabrics, mirror work, toran and brass accents.",
     startingPrice: 40000,
-    image: "/images/sample/gujarati-matki-31002035.jpg",
+    image: "/images/sample/palace-outdoor-mandap-33485973.jpg",
   },
   {
     slug: "floral-elegance",
@@ -203,7 +203,7 @@ export const themes: Theme[] = [
     eventTypes: ["wedding", "engagement", "anniversary"],
     description: "Fresh roses, orchids and white florals with warm lighting.",
     startingPrice: 50000,
-    image: "/images/sample/floral-white-37415974.jpg",
+    image: "/images/sample/white-floral-reception-40881219.jpg",
   },
   {
     slug: "pastel-dream",
@@ -211,7 +211,7 @@ export const themes: Theme[] = [
     eventTypes: ["engagement", "baby-shower", "birthday"],
     description: "Soft peach, blush and mint with pampas grass and neon signs.",
     startingPrice: 20000,
-    image: "/images/sample/pastel-balloons-14457438.jpg",
+    image: "/images/sample/pink-balloon-hall-11282245.jpg",
   },
   {
     slug: "marigold-mela",
@@ -219,7 +219,7 @@ export const themes: Theme[] = [
     eventTypes: ["haldi-mehendi"],
     description: "Bright yellow marigolds, umbrellas, swings and colourful props.",
     startingPrice: 20000,
-    image: "/images/sample/marigold-stage-39820649.jpg",
+    image: "/images/sample/mehendi-fruit-flowers-32866203.jpg",
   },
   {
     slug: "boho-chic",
@@ -227,7 +227,7 @@ export const themes: Theme[] = [
     eventTypes: ["engagement", "birthday", "anniversary"],
     description: "Macramé, pampas, rattan and earthy tones for a modern look.",
     startingPrice: 18000,
-    image: "/images/sample/boho-pampas-28834571.jpg",
+    image: "/images/sample/peach-floral-table-34386822.jpg",
   },
   {
     slug: "jungle-safari",
@@ -235,7 +235,7 @@ export const themes: Theme[] = [
     eventTypes: ["birthday"],
     description: "Green balloons, animal cut-outs and leafy backdrops.",
     startingPrice: 8000,
-    image: "/images/sample/jungle-party-2337838.jpg",
+    image: "/images/sample/lion-theme-party-33158035.jpg",
   },
   {
     slug: "princess-castle",
@@ -243,7 +243,7 @@ export const themes: Theme[] = [
     eventTypes: ["birthday"],
     description: "Pink & gold balloons, castle backdrop and crown props.",
     startingPrice: 8000,
-    image: "/images/sample/princess-birthday-19742191.jpg",
+    image: "/images/sample/pink-silver-balloon-arch-14457430.jpg",
   },
 ];
 
@@ -310,22 +310,22 @@ export interface GalleryItem {
 // SAMPLE photos (free Pexels stock, in /public/images/sample — the number in each file name is its Pexels photo ID).
 // Replace `image` with your real event photos (e.g. "/images/gallery/wedding-1.jpg")
 export const gallery: GalleryItem[] = [
-  { id: 1, title: "Royal Mandap", eventType: "wedding", image: "/images/sample/mandap-pillars-39797460.jpg" },
-  { id: 2, title: "Reception Stage", eventType: "wedding", image: "/images/sample/reception-stage-15242526.jpg" },
-  { id: 3, title: "Grand Entry Gate", eventType: "wedding", image: "/images/sample/entry-gate-16137163.jpg" },
-  { id: 4, title: "Ring Ceremony Stage", eventType: "engagement", image: "/images/sample/ring-tray-18504880.jpg" },
-  { id: 5, title: "Neon Name Backdrop", eventType: "engagement", image: "/images/sample/neon-sign-2002719.jpg" },
-  { id: 6, title: "Marigold Haldi Setup", eventType: "haldi-mehendi", image: "/images/sample/marigold-garland-38697658.jpg" },
-  { id: 7, title: "Mehendi Swing", eventType: "haldi-mehendi", image: "/images/sample/marigold-stage-39820649.jpg" },
-  { id: 8, title: "Jungle Theme Birthday", eventType: "birthday", image: "/images/sample/jungle-birthday-2337847.jpg" },
-  { id: 9, title: "1st Birthday Balloon Arch", eventType: "birthday", image: "/images/sample/balloon-arch-10651684.jpg" },
-  { id: 10, title: "Godh Bharai Pastel Decor", eventType: "baby-shower", image: "/images/sample/baby-shower-table-29964260.jpg" },
-  { id: 11, title: "25th Anniversary Stage", eventType: "anniversary", image: "/images/sample/anniversary-petals-13767931.jpg" },
-  { id: 12, title: "Griha Pravesh Toran", eventType: "housewarming", image: "/images/sample/diya-rangoli-11661801.jpg" },
-  { id: 13, title: "Floral Walkway Arch", eventType: "wedding", image: "/images/sample/floral-walkway-12846021.jpg" },
-  { id: 14, title: "Initials Floral Backdrop", eventType: "engagement", image: "/images/sample/initials-backdrop-17717577.jpg" },
-  { id: 15, title: "Baby Shower Dessert Table", eventType: "baby-shower", image: "/images/sample/baby-shower-dessert-1682462.jpg" },
-  { id: 16, title: "Diya & Petal Decor", eventType: "housewarming", image: "/images/sample/diya-decor-4078516.jpg" },
+  { id: 1, title: "Royal Outdoor Mandap", eventType: "wedding", image: "/images/sample/palace-outdoor-mandap-33485973.jpg" },
+  { id: 2, title: "Reception Sofa Stage", eventType: "wedding", image: "/images/sample/reception-sofa-stage-33485972.jpg" },
+  { id: 3, title: "Grand Entry Arch", eventType: "wedding", image: "/images/sample/white-entry-arch-38348659.jpg" },
+  { id: 4, title: "Crystal Chandelier Reception", eventType: "wedding", image: "/images/sample/crystal-chandelier-reception-17315483.jpg" },
+  { id: 5, title: "Ring Ceremony Lounge", eventType: "engagement", image: "/images/sample/chandelier-lounge-40881229.jpg" },
+  { id: 6, title: "White Lily Table Decor", eventType: "engagement", image: "/images/sample/white-lily-tables-17315458.jpg" },
+  { id: 7, title: "Floral Haldi Mandap", eventType: "haldi-mehendi", image: "/images/sample/floral-haldi-mandap-31307957.jpg" },
+  { id: 8, title: "Mehendi Fruit & Flower Decor", eventType: "haldi-mehendi", image: "/images/sample/mehendi-fruit-flowers-32866203.jpg" },
+  { id: 9, title: "Rose Gold Balloon Bouquet", eventType: "birthday", image: "/images/sample/rose-gold-balloons-7180851.jpg" },
+  { id: 10, title: "Pastel Birthday Dessert Table", eventType: "birthday", image: "/images/sample/pastel-dessert-table-5610323.jpg" },
+  { id: 11, title: "Pink Balloon Celebration Hall", eventType: "baby-shower", image: "/images/sample/pink-balloon-hall-11282245.jpg" },
+  { id: 12, title: "Candlelit Anniversary Dinner", eventType: "anniversary", image: "/images/sample/candlelit-pink-dinner-35981643.jpg" },
+  { id: 13, title: "Garden Anniversary Dinner", eventType: "anniversary", image: "/images/sample/garden-candle-dinner-22661809.jpg" },
+  { id: 14, title: "Brass Diya Pooja Decor", eventType: "housewarming", image: "/images/sample/brass-diya-flowers-6213685.jpg" },
+  { id: 15, title: "Gala Dinner Setup", eventType: "corporate", image: "/images/sample/gala-dinner-38446275.jpg" },
+  { id: 16, title: "Banquet Ballroom Decor", eventType: "corporate", image: "/images/sample/banquet-ballroom-36028895.jpg" },
 ];
 
 export interface Testimonial {
@@ -361,17 +361,17 @@ export const heroSlides = [
   {
     title: "Weddings decorated like royalty",
     subtitle: "Mandap · Stage · Entry gates · Lighting",
-    image: "/images/sample/wedding-mandap-34079355.jpg",
+    image: "/images/sample/royal-fort-mandap-33417234.jpg",
   },
   {
     title: "Engagements that shine",
     subtitle: "Floral arches, neon names & ring ceremony stages",
-    image: "/images/sample/engagement-stage-33469001.jpg",
+    image: "/images/sample/white-floral-stage-39725718.jpg",
   },
   {
     title: "Birthdays full of colour",
     subtitle: "Balloon arches & theme decor at home or hall",
-    image: "/images/sample/jungle-party-2337838.jpg",
+    image: "/images/sample/pink-silver-balloon-arch-14457430.jpg",
   },
 ];
 
